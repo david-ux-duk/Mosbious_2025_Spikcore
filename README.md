@@ -1,6 +1,6 @@
 # Spikcore
 
-The Spikcore team has the goal to design a reconfigurable neuromorphic chip, this neuromorphic chip can be used to test codification schemes, control strategies and learn about analogic circuits and spiking neural networks
+The Spikcore team has the goal to design a reconfigurable neuromorphic chip, this neuromorphic chip can be used to test codification schemes, control strategies and learn about analogic circuits and spiking neural networkssida
 
 ## Backghround 
 ### What is MOSbius
